@@ -51,50 +51,10 @@ C:\USERS\<UserName>\PROJECT
 ```
 # Требования к файловой структуре плагина
 
-Файловая структура плагина должна повторять [файловую структуру игрового мода](https://github.com/k64t34/SourceModPawnCompilerPluginHelper/wiki/File-structure-of-the-game-mod) и SourceMod.
+Файловая структура плагина должна повторять [файловую структуру игрового мода](https://github.com/k64t34/SourceModPawnCompilerPluginHelper/wiki/File-structure-of-the-game-mod) и [SourceMod](https://github.com/k64t34/SourceModPawnCompilerPluginHelper/wiki/File-structure-of-the-SourceMod).
 
 
-```sh
 
-C:\USERS\<UserName>\PROJECT\SOURCEMOD
-├───addons
-│   ├───metamod
-│   └───sourcemod
-│       ├───bin
-│       ├───configs
-│       │   ├───geoip
-│       │   └───sql-init-scripts
-│       │       ├───mysql
-│       │       └───sqlite
-│       ├───data
-│       ├───extensions
-│       ├───gamedata
-│       │   ├───core.games
-│       │   ├───sdkhooks.games
-│       │   ├───sdktools.games
-│       │   └───sm-cstrike.games
-│       ├───logs
-│       ├───plugins
-│       │   └───disabled
-│       ├───scripting
-│       │   ├───admin-flatfile
-│       │   ├───adminmenu
-│       │   ├───basebans
-│       │   ├───basecomm
-│       │   ├───basecommands
-│       │   ├───basevotes
-│       │   ├───funcommands
-│       │   ├───funvotes
-│       │   ├───include
-│       │   ├───playercommands
-│       │   └───testsuite
-│       └───translations
-│           ├───ar
-│           :
-│           └───zho
-└───cfg
-    └───sourcemod
-```
 При использовании библиотеки smK64t  также необходимо клонировать https://github.com/k64t34/smK64t.sourcemod с подмодулем smLib https://github.com/bcserv/smlib
 
 В итоге должно быть три папки
