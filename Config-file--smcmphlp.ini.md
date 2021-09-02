@@ -13,17 +13,19 @@
 
 ### Раздел [Compiler]
 ```sh
-[Compiler]
+[Compiler] 
 ;Параметры, передаваемы в командную строку компилятора spcomp.exe  
 Parameters=
 
 ;Пути поиска библиотек ( в данном случае файлов *.ins) 
 ;Default included sourcemod\scripting\include 
+;Delimiter is semicolon
 Include=..\smk64t\scripting\include;..\smk64t\sourcemod-1.7.3-git5301\include;..\smk64t\smlib\scripting\include;
 
 ;Папка где расположен файл компилятора. В данном случае это папка C:\USERS\<UserName>\PROJECT\SOURCEMOD\addons\sourcemod\scripting 
 ;Можно указывать абсолютный путь. D:\USERS\<UserName>\PROJECT\SOURCEMOD\addons\sourcemod\scripting 
 ;Можно указывать путь относительно папки текущего проекта. ..\SOURCEMOD\addons\sourcemod\scripting 
+;Если параметр не задан, то Compilator_Folder присваивается значение папка расположения SMcompiler.exe
 Compilator_Folder=..\SOURCEMOD\addons\sourcemod\scripting
 
 
