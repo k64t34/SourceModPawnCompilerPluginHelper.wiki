@@ -11,8 +11,9 @@ Source Mod Pawn Compiler Plugin Helper (далее Помощник) выпол�
 
 - TODO: Позволяет отправлять команды на сервер
 
-# Условия использования
-Наличие папки с SourceMod.  *Далее для примера используется папка* ```C:\USERS\<UserName>\PROJECT\SOURCEMOD```
+# Требования перед использованием
+Наличие папки с SourceMod. 
+Для этого:
 
 1.	Скачать файл дистрибутива  [SourceMod sourcemod-1.10.0-gitXXXX-windows.zip](https://www.sourcemod.net/downloads.php?branch=stable)
 
@@ -21,12 +22,12 @@ Source Mod Pawn Compiler Plugin Helper (далее Помощник) выпол�
 # Установка Помощника
 1.	Скачать [SMcompiler.exe](https://github.com/k64t34/SourceModPawnCompilerPluginHelper/releases)
 2.	Скопировать `SMcompiler.exe` и `smcmphlp.ini` в папку ```C:\USERS\<UserName>\PROJECT\SOURCEMOD\addons\sourcemod\scripting```
-3.	Отредактировать в файле [`smcmphlp.ini`](https://github.com/k64t34/SourceModPawnCompilerPluginHelper/wiki/Config-file--smcmphlp.ini) пути к папкам SourceMod, библиотекам; адрес, логин, пароль к Source Dedicated Serverи т.п.  
+3.	Отредактировать в файле [`smcmphlp.ini`](https://github.com/k64t34/SourceModPawnCompilerPluginHelper/wiki/Config-file--smcmphlp.ini) пути к папкам SourceMod, библиотекам; адрес, логин, пароль к Source Dedicated Server и т.п.  
 
 # Исходные данные
 
 1. Папка SourceMod. *Далее для примера используется папка* ```C:\USERS\<UserName>\PROJECT\SOURCEMOD```
-2. Папка с плагином. *Далее для примера используется папка* ``` C:\USERS\<UserName>\PROJECT\<Your Plugins>``` 
+2. Папка с плагином. *Далее для примера используется папка* ``` C:\USERS\<UserName>\PROJECT\<Your Plugin>``` 
 
 ## Минимум
 
@@ -35,7 +36,7 @@ Source Mod Pawn Compiler Plugin Helper (далее Помощник) выпол�
 ```
 C:\USERS\<UserName>\PROJECT
                       ├─ SOURCEMOD
-                      └─ <Your Plugins>
+                      └─ <Your Plugin>
 ```
 ## Расширения
 
@@ -45,7 +46,7 @@ C:\USERS\<UserName>\PROJECT
 ```
 C:\USERS\<UserName>\PROJECT
                       ├─ SOURCEMOD
-                      ├─ <Your Plugins>					  
+                      ├─ <Your Plugin>					  
                       ├─ smLIB 
                       └─ smK64T					  
 ```
@@ -53,15 +54,16 @@ C:\USERS\<UserName>\PROJECT
 
 Файловая структура плагина должна повторять [файловую структуру игрового мода](https://github.com/k64t34/SourceModPawnCompilerPluginHelper/wiki/File-structure-of-the-game-mod) и [SourceMod](https://github.com/k64t34/SourceModPawnCompilerPluginHelper/wiki/File-structure-of-the-SourceMod).
 
-Файл с исходным кодом плагина должен находится в папке ```C:\USERS\<UserName>\PROJECT\<Your Plugins>\game\addons\sourcemod\scripting``` 
+Файл с исходным кодом плагина должен находится в папке ```C:\USERS\<UserName>\PROJECT\<Your Plugin>\game\addons\sourcemod\scripting``` 
 ```sh
-C:\USERS\<UserName>\PROJECT\<Your Plugins>
+
+C:\USERS\<UserName>\PROJECT\<Your Plugin>
 └── game
 	├───addons	
 	│	└───sourcemod
 	│		├───plugins
 	│		├───scripting 
-	│		│	└───<Your Plugins.sp>
+	│		│	└───<Your Plugin.sp>
 	│		└───translations
 	│			├───ar
 	│			:
@@ -71,21 +73,21 @@ C:\USERS\<UserName>\PROJECT\<Your Plugins>
 	├───custom
 	└───download	
 		├───materials
-		│   └───<Your Plugins>	
+		│   └───<Your Plugin>	
 		└───sound
-			└───<Your Plugins>
+			└───<Your Plugin>
 
 
 ```
 ### Минимальная файловая структура плагина:
-C:\USERS\<UserName>\PROJECT\<Your Plugins>\game\addons\sourcemod\scripting
+C:\USERS\<UserName>\PROJECT\<Your Plugin>\game\addons\sourcemod\scripting
 ```sh
-C:\USERS\<UserName>\PROJECT\<Your Plugins>
+C:\USERS\<UserName>\PROJECT\<Your Plugin>
 └── game
 	└───addons	
 		└───sourcemod
 			└───scripting 
-				└───<Your Plugins.sp>
+				└───<Your Plugin.sp>
 ```
 # Параметры командой строки SMcompiler.exe
 
