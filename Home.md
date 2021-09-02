@@ -52,20 +52,32 @@ C:\USERS\<UserName>\PROJECT
 # Требования к файловой структуре плагина
 
 Файловая структура плагина должна повторять [файловую структуру игрового мода](https://github.com/k64t34/SourceModPawnCompilerPluginHelper/wiki/File-structure-of-the-game-mod) и [SourceMod](https://github.com/k64t34/SourceModPawnCompilerPluginHelper/wiki/File-structure-of-the-SourceMod).
+```sh
+
+C:\USERS\<UserName>\PROJECT\<Your Plugins>
+└── game
+	├───addons	
+	│	└───sourcemod
+	│		├───plugins
+	│		├───scripting 
+	│		│	└───<Your Plugins.sp>
+	│		└───translations
+	│			├───ar
+	│			:
+	│			└───zho
+	├───cfg
+	│   └───sourcemod
+	├───custom
+	└───download	
+		├───materials
+		│   └───<Your Plugins>	
+		└───sound
+			└───<Your Plugins>
 
 
+```
+# Параметры командой строки SMcompiler.exe
 
-При использовании библиотеки smK64t  также необходимо клонировать https://github.com/k64t34/smK64t.sourcemod с подмодулем smLib https://github.com/bcserv/smlib
-
-В итоге должно быть три папки
-
-D:\USERS\<UserName>\PROJECT
-                      ├─ SOURCEMOD
-                      ├─ SMK64T.SOURCEMOD 
-                      └─ PLUGIN
-
-
-1. Параметры коммандой строки SMcompiler.exe
 SMcompiler.exe <path\plugin.sp>, где <path\plugin.sp> - имя файла с исходным кодом. 
 
 2.Файловая структура проекта плагина или только один файл
