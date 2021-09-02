@@ -44,27 +44,30 @@ Plugin_Author=
 ;Parameters for debug plugin in server
 [Server]
 
-;Parameters for copy plugin to server over SMB share or local
+;Parameters for copy plugin files to Source Dedicated Server over SMB share or local 
 
-;IP address or domain name of host to copy plugin.
-;If the Hostname parameter value is not set
-;and
-;the SRCDS_Folder parameter is not a link to a valid local disk,
-;then copy process will not start.
+;IP address or domain name of host to copy plugin files.
+;If the Hostname parameter value is not set and the SRCDS_Folder parameter is not a link to a valid local disk, then copy process will not start.
 ;Optional
 Hostname=
 
+;Shared resource name. \\Hostname\Share must combine valid network path
+;If the Share parameter value is not set and the SRCDS_Folder parameter is not a link to a valid local disk, then copy process will not start.
 ;Optional
 Share=tmp
 
 ;Optional
-Share_User=dod
+Share_User=
 
 ;Optional
-Share_Password=12345678
+Share_Password=
 
+;Path to local or remote folder of Source Dedicated Server game mod.
+;For remote folder  \\Hostname\Share\SRCDS_Folder must combine valid network path 
+;Example for local folder: d:\srcds\cstrike
+;Example for remote folder: srcds\cstrike
 ;Optional
-SRCDS_Folder=\srcds.dod.2021\dod
+SRCDS_Folder=
 
 ;IP address or domain name of Source Dedicated Server.
 ;If the rcon_address parameter value is not set, then try use value of Hostname parameter.
