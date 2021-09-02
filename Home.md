@@ -51,7 +51,7 @@ C:\USERS\<UserName>\PROJECT
 ```
 # Требования к файловой структуре плагина
 
-Файловая структура плагина должна повторять файловую структуру игрового мода и SourceMod.
+Файловая структура плагина должна повторять [файловую структуру игрового мода](https://github.com/k64t34/SourceModPawnCompilerPluginHelper/wiki/File-structure-of-the-game-mod) и SourceMod.
 
 
 ```sh
