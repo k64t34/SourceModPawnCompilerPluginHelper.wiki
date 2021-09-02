@@ -12,26 +12,35 @@
 ## Параметры в файле smcmphlp.ini
 
 ### Раздел [Compiler]
+Параметры для компиляции плагина
 ```sh
+;Parameters for compiling plugin
 [Compiler] 
+
 ;Параметры, передаваемы в командную строку компилятора spcomp.exe 
+;Optional
 Parameters=
 
 ;Пути поиска библиотек ( в данном случае файлов *.ins) 
 ;Default included sourcemod\scripting\include 
 ;Delimiter is semicolon
+;Optional
 Include=..\smlib\scripting\include;
 
 ;Папка где расположен файл компилятора. В данном случае это папка C:\USERS\<UserName>\PROJECT\SOURCEMOD\addons\sourcemod\scripting 
 ;Можно указывать абсолютный путь. D:\USERS\<UserName>\PROJECT\SOURCEMOD\addons\sourcemod\scripting 
 ;Можно указывать путь относительно папки текущего проекта. ..\SOURCEMOD\addons\sourcemod\scripting 
 ;Если параметр не задан, то Compilator_Folder присваивается значение папка расположения SMcompiler.exe
+;Optional
 Compilator_Folder=..\SOURCEMOD\addons\sourcemod\scripting
 
-
-;Указать автора плагина
-Plugin_Author="Plugin_Author"
-
+;Plugin author
+;Optional
+Plugin_Author=
+```
+### Раздел [Server]
+; Параметры для отладки плагина на сервере
+```sh
 ; Параметры для отладки плагина на сервере
 [Server]
 rcon_address=ip-address
