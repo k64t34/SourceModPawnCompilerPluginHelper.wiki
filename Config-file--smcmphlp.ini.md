@@ -71,9 +71,6 @@ SRCDS_Folder=
 
 ;IP address or domain name of Source Dedicated Server.
 ;If the rcon_address parameter value is not set, then try use value of Hostname parameter.
-;and
-;the value of the SRCDS_Folder parameter is not set or the value of the SRCDS_Folder parameter is not a link to a valid local disk,
-;then the program will stop.
 ;Optional
 rcon_address=
 
@@ -82,16 +79,19 @@ rcon_address=
 ;Optional
 rcon_port=
 
-rcon_password="password"
-; Путь куда копировать скомпилированный плагин по протоколу SMB. Путь в формати URI. Это может быть локальный диск или  удаленный сервер
-;path to folder in LAN or
-SRCDS_Folder=\\server1\c$\srcds\game\addons\sourcemod\plugin
-; Путь куда копировать скомпилированный плагин по протоколу FTP. Путь в формати URL.
-SRCDS_FTP=ftp://server/game/addons/sourcemod/plugin
-;Перезапусить srcds перед отладкой новой скомпилированной версии плугина
-RestartServer=False
-;Перезапусить карту на srcds  перед отладкой новой скомпилированной версии плугина
-RestartMap=No
+;rcon_password for access to Source Dedicated Server
+;Optional
+rcon_password=
+
+;Restart srcds after load plugin files to Source Dedicated Server
+;Default:No
+;Optional
+RestartServer=
+
+;Restart map after load plugin files to Source Dedicated Server
+;Default:False
+;Optional
+RestartMap=
 
 
 
