@@ -13,7 +13,7 @@
 
 ### Раздел [Compiler] 
 Параметры для компиляции плагина
-```sh
+```ini
 ;Parameters for compiling plugin
 [Compiler] 
 
