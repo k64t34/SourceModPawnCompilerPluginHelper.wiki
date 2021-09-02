@@ -44,10 +44,13 @@ Plugin_Author=
 ;Parameters for debug plugin in server
 [Server]
 
-;Parameters for copy plugin to server
+;Parameters for copy plugin to server over SMB share or local
 
 ;IP address or domain name.
-;If the value is not set, the program stops
+;If the Hostname parameter value is not set
+;and
+;the value of the SRCDS_Folder parameter is not set or the value of the SRCDS_Folder parameter is not a link to a local disk,
+;then the program will stop.
 ;Optional
 Hostname=
 
