@@ -54,7 +54,7 @@ Hostname=
 ;Shared resource name. \\Hostname\Share must combine valid network path
 ;If the Share parameter value is not set and the SRCDS_Folder parameter is not a link to a valid local disk, then copy process will not start.
 ;Optional
-Share=tmp
+Share=
 
 ;Optional
 Share_User=
