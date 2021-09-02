@@ -11,7 +11,7 @@
 
 ## Параметры в файле smcmphlp.ini
 
-### Раздел [Compiler]
+### Раздел [Compiler] 
 Параметры для компиляции плагина
 ```sh
 ;Parameters for compiling plugin
@@ -39,10 +39,24 @@ Compilator_Folder=..\SOURCEMOD\addons\sourcemod\scripting
 Plugin_Author=
 ```
 ### Раздел [Server]
-; Параметры для отладки плагина на сервере
+Параметры для отладки плагина на сервере 
 ```sh
-; Параметры для отладки плагина на сервере
+;Parameters for debug plugin in server
 [Server]
+
+;Parameters for copy plugin to server
+
+;IP address or domain name.
+;If the value is not set, the program stops
+;Optional
+Hostname=
+
+Share=tmp
+Share_User=dod
+Share_Password=12345678
+SRCDS_Folder=\srcds.dod.2021\dod
+
+
 rcon_address=ip-address
 rcon_port=port
 rcon_password="password"
