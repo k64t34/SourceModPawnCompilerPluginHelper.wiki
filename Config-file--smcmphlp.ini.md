@@ -40,7 +40,7 @@ Plugin_Author=
 ```
 ### Раздел [Server]
 Параметры для отладки плагина на сервере 
-```sh
+```ini
 ;Parameters for debug plugin in server
 [Server]
 
