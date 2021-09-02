@@ -46,22 +46,36 @@ Plugin_Author=
 
 ;Parameters for copy plugin to server over SMB share or local
 
-;IP address or domain name.
+;IP address or domain name of host to copy plugin.
 ;If the Hostname parameter value is not set
 ;and
-;the value of the SRCDS_Folder parameter is not set or the value of the SRCDS_Folder parameter is not a link to a local disk,
+;the value of the SRCDS_Folder parameter is not set or the value of the SRCDS_Folder parameter is not a link to a valid local disk,
 ;then the program will stop.
 ;Optional
 Hostname=
 
+;Optional
 Share=tmp
+;Optional
 Share_User=dod
+;Optional
 Share_Password=12345678
+;Optional
 SRCDS_Folder=\srcds.dod.2021\dod
 
+;IP address or domain name of Source Dedicated Server.
+;If the rcon_address parameter value is not set, then try use value of Hostname parameter.
+;and
+;the value of the SRCDS_Folder parameter is not set or the value of the SRCDS_Folder parameter is not a link to a valid local disk,
+;then the program will stop.
+;Optional
+rcon_address=
 
-rcon_address=ip-address
-rcon_port=port
+;Port Source Dedicated Server
+;Default:27015
+;Optional
+rcon_port=
+
 rcon_password="password"
 ; Путь куда копировать скомпилированный плагин по протоколу SMB. Путь в формати URI. Это может быть локальный диск или  удаленный сервер
 ;path to folder in LAN or
