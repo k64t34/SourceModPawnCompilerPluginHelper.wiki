@@ -93,9 +93,9 @@ C:\USERS\<UserName>\PROJECT\<Your Plugin>
 ```
 # Параметры командой строки SMcompiler.exe
 
-```SMcompiler.exe <path\plugin.sp>```
+```SMcompiler.exe <path\Your Plugin.sp>```
 
-	где <path\plugin.sp> - имя файла с исходным кодом. 
+	где <path\Your Plugin.sp> - имя файла с исходным кодом. 
 
 # Конфигурация работы помощника SMcompiler.exe
 
