@@ -135,8 +135,7 @@ Add show plugin info after restart plugin in server.
 - [x] При отсутствии действий в окне - закрыть через таймаут
 - fix rcon bug
  
-https://help.github.com/articles/basic-writing-and-formatting-syntax/
-http://keepachangelog.com/ru/
+
 Added для новых функций.
 Changed для изменений в существующей функциональности.
 Deprecated для функциональности, которая будет удалена в следующих версиях.
