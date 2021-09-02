@@ -1,42 +1,32 @@
 # Конфигурационный файл smcmphlp.ini
 
+## Путь к папкам и файлам
+Пути к файлам и папкам можно указывать как абсолютный так и относительный.
+Точкой отсчета относительного пути к файлу или папке является папка текущего проекта.  
+Пример указания абсолютного пути:  
+```C:\USERS\<UserName>\PROJECT\SOURCEMOD\addons\sourcemod\scripting``` 
 
+Пример указания относительного пути:  
+```..\SOURCEMOD\addons\sourcemod\scripting```
 
+## Параметры в файле smcmphlp.ini
 
-
-
+### Раздел [Compiler]
 ```sh
-
-Описания параметров в файле smcmphlp.ini
-
-Пути к файлам и папкам можно указывать как асболютный так и относительный.
-Точкой отсчета относительного пути к файлу или папке явлется папка текущего проекта.
-Пример указания асболютного пути: 
-D:\USERS\<UserName>\PROJECT\SOURCEMOD\addons\sourcemod\scripting 
-Пример указания относительного пути: 
-..\SOURCEMOD\addons\sourcemod\scripting 
-
 [Compiler]
-;Файл компилятора плагинов для SourceMod. 
-Compilator="spcomp.exe" 
-;Параметры, передаваемы в коммандную строку компилятора плагина
+;Параметры, передаваемы в командную строку компилятора spcomp.exe  
 Parameters=
 
-;TODO:make descriptipn
+;Пути поиска библиотек ( в данном случае файлов *.ins) 
+;Default included sourcemod\scripting\include 
 Include=..\smk64t\scripting\include;..\smk64t\sourcemod-1.7.3-git5301\include;..\smk64t\smlib\scripting\include;
 
-;Default included:
-;sourcemod\scripting\include 
-
-;TODO:make descriptipn
-;smK64t\scripting\include
-;smlib\scripting\include
-
-
-;Папка где расположен файл компилятора. В данном случае это папка D:\USERS\<UserName>\PROJECT\SOURCEMOD\addons\sourcemod\scripting 
+;Папка где расположен файл компилятора. В данном случае это папка C:\USERS\<UserName>\PROJECT\SOURCEMOD\addons\sourcemod\scripting 
 ;Можно указывать абсолютный путь. D:\USERS\<UserName>\PROJECT\SOURCEMOD\addons\sourcemod\scripting 
 ;Можно указывать путь относительно папки текущего проекта. ..\SOURCEMOD\addons\sourcemod\scripting 
 Compilator_Folder=..\SOURCEMOD\addons\sourcemod\scripting
+
+
 ;Указать автора плагина
 Plugin_Author="Plugin_Author"
 
