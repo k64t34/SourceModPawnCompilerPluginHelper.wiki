@@ -49,17 +49,20 @@ Plugin_Author=
 ;IP address or domain name of host to copy plugin.
 ;If the Hostname parameter value is not set
 ;and
-;the value of the SRCDS_Folder parameter is not set or the value of the SRCDS_Folder parameter is not a link to a valid local disk,
-;then the program will stop.
+;the SRCDS_Folder parameter is not a link to a valid local disk,
+;then copy process will not start.
 ;Optional
 Hostname=
 
 ;Optional
 Share=tmp
+
 ;Optional
 Share_User=dod
+
 ;Optional
 Share_Password=12345678
+
 ;Optional
 SRCDS_Folder=\srcds.dod.2021\dod
 
