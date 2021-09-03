@@ -21,7 +21,7 @@
 ;Optional
 Parameters=
 
-;Пути поиска библиотек ( в данном случае файлов *.ins) 
+;Пути поиска библиотек ( в данном случае файлов *.ins)
 ;Default included sourcemod\scripting\include 
 ;Delimiter is semicolon
 ;Optional
@@ -32,7 +32,8 @@ Include=..\smlib\scripting\include;
 ;Можно указывать путь относительно папки текущего проекта. ..\SOURCEMOD\addons\sourcemod\scripting 
 ;Если параметр не задан, то Compilator_Folder присваивается значение папка расположения SMcompiler.exe
 ;Optional
-Compilator_Folder=..\SOURCEMOD\addons\sourcemod\scripting
+;Example:Compilator_Folder=..\SOURCEMOD\addons\sourcemod\scripting
+Compilator_Folder=
 
 ;Plugin author
 ;Optional
